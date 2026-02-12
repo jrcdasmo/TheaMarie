@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentine Facts | Did You Know?</title>
+  <link rel="icon" type="image/png" href="assets/img/heart.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <p class="kicker">Did you know?</p>
+      <h1>Valentine Facts <span class="hero-byline">- By Thea Marie Cubin</span></h1>
+      <p class="intro">
+        Short facts about the origins of Valentine&apos;s Day and why it is marked on February&nbsp;14.
+      </p>
+    </div>
+  </header>
+
+  <main class="container" aria-label="Main content">
+    <section class="controls" aria-label="Fact controls">
+      <div class="control">
+        <label for="categoryFilter">Category</label>
+        <select id="categoryFilter" aria-label="Filter facts by category">
+          <option value="all">All</option>
+          <option value="origins">Origins</option>
+          <option value="feb14">Feb 14</option>
+        </select>
+      </div>
+
+      <div class="control control-search">
+        <label for="searchInput">Search</label>
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Search title or fact text"
+          aria-label="Search facts by title or text"
+        >
+      </div>
+
+      <div class="control control-theme">
+        <label for="themeToggle">Theme</label>
+        <button id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+          Dark mode
+        </button>
+      </div>
+    </section>
+
+    <section aria-label="Valentine fact cards">
+      <div id="factsGrid" class="cards-grid" aria-live="polite"></div>
+      <p id="emptyState" class="empty-state" hidden>No facts match your filters.</p>
+    </section>
+
+    <aside class="disclaimer" aria-label="Historical disclaimer">
+      <strong>Disclaimer:</strong> Accounts of St. Valentine and the choice of February 14 are historically mixed.
+      Treat these as brief summaries and verify details in the linked sources.
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <h2>About &amp; Sources</h2>
+      <p>
+        This is a small educational demo. Each card includes a source link so you can check primary references or
+        editorial summaries directly.
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
